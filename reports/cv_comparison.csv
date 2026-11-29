@@ -1,0 +1,5 @@
+model,cv_f1_mean,cv_recall_mean,cv_precision_mean,cv_roc_auc_mean
+Dummy,0.0,0.0,0.0,0.5
+LogReg_Balanced,0.733,0.72,0.7767,0.847
+RandomForest_Balanced,0.6867,0.64,0.75,0.8835
+GradBoost,0.6821,0.5733,0.86,0.8215
